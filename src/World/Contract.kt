@@ -1,0 +1,4 @@
+package World
+
+class Contract {
+}
